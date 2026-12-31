@@ -222,8 +222,17 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-data/
-articles/
+# Données volumineuses
+data/*
+!data/.gitkeep
+
+# Articles PDF
+articles/*
+!articles/.gitkeep
+
+# Fichiers macOS
 .DS_Store
+
+# Fichiers en général lourds
 *.csv
 *.zip
